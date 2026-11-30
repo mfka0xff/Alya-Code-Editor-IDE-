@@ -1,3 +1,4 @@
+<img width="1600" height="865" alt="alya" src="https://github.com/user-attachments/assets/c4bd0dfc-c112-4a8a-b7f8-e4c37685a767" />
 # Alya
 
 A native C++20 code editor built on GLFW, OpenGL, and Dear ImGui's `ImDrawList`. All UI panels, controls, and text surfaces are drawn directly with `ImDrawList` primitives without standard widget windows. Targets Windows and Linux.
